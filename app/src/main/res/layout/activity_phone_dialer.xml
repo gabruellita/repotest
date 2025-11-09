@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter text here" />
+
+        <ImageButton
+            android:id="@+id/imageBtn"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:scaleType="fitCenter"
+            android:layout_gravity="right"
+            android:layout_marginTop="16dp"
+            android:src = "@drawable/delete" />
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:columnCount="3"
+            android:padding="16dp"
+            android:rowCount="4">
+
+            <Button
+                android:id="@+id/btn00"
+                android:layout_row="0"
+                android:layout_column="0"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btn01"
+                android:layout_row="0"
+                android:layout_column="1"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btn02"
+                android:layout_row="0"
+                android:layout_column="2"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btn10"
+                android:layout_row="1"
+                android:layout_column="0"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btn11"
+                android:layout_row="1"
+                android:layout_column="1"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btn12"
+                android:layout_row="1"
+                android:layout_column="2"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btn20"
+                android:layout_row="2"
+                android:layout_column="0"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btn21"
+                android:layout_row="2"
+                android:layout_column="1"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btn22"
+                android:layout_row="2"
+                android:layout_column="2"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btn30"
+                android:layout_row="3"
+                android:layout_column="0"
+                android:text="*" />
+
+            <Button
+                android:id="@+id/btn31"
+                android:layout_row="3"
+                android:layout_column="1"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btn32"
+                android:layout_row="3"
+                android:layout_column="2"
+                android:text="#" />
+        </GridLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/imageBtn2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="fitCenter"
+            android:layout_gravity="start"
+            android:layout_weight="1"
+            android:src="@drawable/call" />
+
+        <ImageButton
+            android:id="@+id/imageBtn3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="fitCenter"
+            android:layout_gravity="end"
+            android:layout_weight="1"
+            android:src="@drawable/decline" />
+
+    </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
